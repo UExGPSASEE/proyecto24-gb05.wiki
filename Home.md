@@ -1,8 +1,8 @@
 # Home
 
-## Bienvenido a la Wiki de [Nombre del Proyecto]
+## Bienvenido a la Wiki de Cineverse
 
-¡Gracias por visitar la wiki de nuestro proyecto! Aquí encontrarás toda la documentación necesaria para entender, contribuir y utilizar [Nombre del Proyecto]. Usa el menú de navegación a la derecha para acceder a las diferentes secciones de la wiki.
+¡Gracias por visitar la wiki de nuestro proyecto! Aquí encontrarás toda la documentación necesaria para entender, contribuir y utilizar Cineverse. 
 
 ---
 
