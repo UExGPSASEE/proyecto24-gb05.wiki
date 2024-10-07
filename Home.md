@@ -1,7 +1,7 @@
 # Inicio de Cineverse!!
 
 🚀 Bienvenido a CINEVERSE 🎥
-![Imagen de WhatsApp 2024-10-07 a las 18 23 33_93b26ac5](https://github.com/user-attachments/assets/b9b3f592-0414-473a-a1c6-798379b1ed41)
+![Cineverse](https://github.com/user-attachments/assets/efed8f57-7327-450e-bcda-d279b9153db5)
 
 En este repositorio, te presentamos el emocionante proyecto de microservicios sobre reproducción de contenido multimedia. A lo largo de esta wiki, encontrarás todos los recursos, documentación y detalles necesarios para comprender cómo hemos abordado el proyecto y las decisiones que nos han llevado a estructurarlo de esta manera.
 
