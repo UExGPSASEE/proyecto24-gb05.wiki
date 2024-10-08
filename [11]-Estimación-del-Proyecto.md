@@ -20,10 +20,10 @@ Se ha estimado un total de **349.17 horas** para el desarrollo de los casos de u
 2. **Tareas previas al desarrollo de casos de uso**: 76.30 horas  
    - Estas horas se asignan a la planificación inicial, identificación de actores y definición general del sistema.
 
-3. **Gestión de riesgos **: 21.62 horas  
+3. **Gestión de riesgos**: 21.62 horas  
    - Este tiempo está reservado para identificar y mitigar riesgos potenciales en el proyecto.
 
-4. **Estudio de nuevas tecnologías **: 18.38 horas  
+4. **Estudio de nuevas tecnologías**: 18.38 horas  
    - Se destinarán estas horas para que el equipo se familiarice con las tecnologías a utilizar durante el desarrollo.
 
 5. **Desarrollo de casos de uso**: 349.17 horas  
