@@ -52,12 +52,13 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 
 ![{AC8FDB4F-4759-43E1-BF80-6B20F872A8CD}](https://github.com/user-attachments/assets/cf58b3e5-2a07-425c-a968-debaf1750217)
 
+**Project Manajer**
 ![{65A92D55-669A-4A85-9B84-63098744E056}](https://github.com/user-attachments/assets/67feca1f-b16f-48df-83e0-3e33ad43038e)
-
+**Arquitecto Software**
 ![{D9EF37B5-7BAE-48C8-AE09-6C5639BAB96A}](https://github.com/user-attachments/assets/ca699e15-a349-41dd-9ef2-954f5ce466fe)
-
+**Programador Senior**
 ![{52EFD111-4F3F-4285-A31A-9466A0CE51CC}](https://github.com/user-attachments/assets/2796edfe-5763-423c-978e-8d0e52f0104e)
-
+**Programador Junior**
 ![{B8C961CE-1BFA-4C29-A3C5-0AFD46023963}](https://github.com/user-attachments/assets/26e3677d-789f-4ec1-ad8a-4713cccfdea4)
 
 La foto muestra claramente que el proyecto es viable. Aunque las horas asignadas a algunas tareas parecen exceder los topes establecidos, esto se debe a que ProjectLibre distribuye las horas de forma lineal a lo largo del tiempo, sin tener en cuenta la disponibilidad personalizada de los miembros del equipo. En lugar de ajustarse a las jornadas específicas de cada trabajador(máximo 8 horas trabajadas en un día), reparte las horas de manera uniforme a lo largo de las iteraciones.
