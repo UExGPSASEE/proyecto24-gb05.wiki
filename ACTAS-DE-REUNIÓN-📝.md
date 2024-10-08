@@ -7,7 +7,7 @@
 - Martín Iglesias López
 -------------------------
 - Javier Berrocal
-
+-------------------------
 **Fecha:** 30 - 09 - 2024 📅
 
 **Objetivo:** Primera reunión sobre el proyecto. 🎯
