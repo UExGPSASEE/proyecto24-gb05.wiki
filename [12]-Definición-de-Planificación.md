@@ -21,6 +21,7 @@
 | **Implementación (I)**             | 448                 |
 | **Test e Integración (T&I)**       | 280                 |
 | **Despliegue (D)**                 | 56                  |
+
 ![{338F048B-26E3-4E8D-83CB-6AA7C242E9DD}](https://github.com/user-attachments/assets/bdf11009-bcba-4ab6-8968-460877587879)
 
 Este esquema distribuye las horas máximas semanales respetando las 40 horas, asegurando una adecuada distribución de roles y responsabilidades en cada fase del proyecto.
