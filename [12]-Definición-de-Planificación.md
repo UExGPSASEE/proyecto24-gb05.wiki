@@ -21,6 +21,7 @@
 | **Implementación (I)**             | 448                 |
 | **Test e Integración (T&I)**       | 280                 |
 | **Despliegue (D)**                 | 56                  |
+![{338F048B-26E3-4E8D-83CB-6AA7C242E9DD}](https://github.com/user-attachments/assets/bdf11009-bcba-4ab6-8968-460877587879)
 
 Este esquema distribuye las horas máximas semanales respetando las 40 horas, asegurando una adecuada distribución de roles y responsabilidades en cada fase del proyecto.
 
@@ -44,6 +45,8 @@ Este esquema distribuye las horas máximas semanales respetando las 40 horas, as
 | **CU3: 👥 Cambio de usuario**          |          |          |          |          | R A&D 7.75  | IMP 10.34| TI D 7.75|
 | **CU13: ❤️ Seleccionar favoritos**     |          |          |          |          | R A&D 5.17  | IMP 6.89 | TI D 5.17|
 | **CU15: 📑 Ver lista de favoritos**    |          |          |          |          | R A&D 6.46  | IMP 8.62 | TI D 6.46|
+
+![{67F85C14-4709-4C7E-8C57-0B9875DE0F54}](https://github.com/user-attachments/assets/7487ac85-43c5-491f-ab5e-ac3d65f1f941)
 
 ### Explicación de la Planificación 📊
 
