@@ -1,3 +1,3 @@
 ---
-**Jorge Valle Neila** | **Ángel Urbina Bello** | **Javier Arias Rodríguez** | **Martín Iglesias López**
+**Jorge Valle Neila** | **Ángel Urbina Bello** | **Martín Iglesias López** | **Javier Arias Rodríguez**
 ---
