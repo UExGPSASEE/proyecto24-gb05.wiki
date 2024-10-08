@@ -60,7 +60,7 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 
 ![{B8C961CE-1BFA-4C29-A3C5-0AFD46023963}](https://github.com/user-attachments/assets/26e3677d-789f-4ec1-ad8a-4713cccfdea4)
 
-La foto muestra claramente que el proyecto es viable. Aunque las horas asignadas a algunas tareas parecen exceder los topes establecidos, esto se debe a que ProjectLibre distribuye las horas de forma lineal a lo largo del tiempo, sin tener en cuenta la disponibilidad personalizada de los miembros del equipo. En lugar de ajustarse a las jornadas específicas de cada trabajador, reparte las horas de manera uniforme a lo largo de las iteraciones.
+La foto muestra claramente que el proyecto es viable. Aunque las horas asignadas a algunas tareas parecen exceder los topes establecidos, esto se debe a que ProjectLibre distribuye las horas de forma lineal a lo largo del tiempo, sin tener en cuenta la disponibilidad personalizada de los miembros del equipo. En lugar de ajustarse a las jornadas específicas de cada trabajador(máximo 8 horas trabajadas en un día), reparte las horas de manera uniforme a lo largo de las iteraciones.
 
 Sin embargo, al observar detenidamente el consumo real de horas por cada miembro del equipo, se puede ver que el total de horas trabajadas no excede las horas disponibles en cada iteración. Además, no se sobrepasa el límite de 8 horas diarias de trabajo por persona, lo que garantiza que el ritmo de trabajo es sostenible y no provoca sobrecarga en el equipo.
 
