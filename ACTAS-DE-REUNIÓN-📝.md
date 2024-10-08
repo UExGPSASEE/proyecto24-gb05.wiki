@@ -20,4 +20,4 @@
 - Esperar a decisiones del cliente sobre requisitos del proyecto. ⏳
 
 # ACTA DE REUNIÓN 12 📝
-##      No realizada aun
+##      No realizada aun...
