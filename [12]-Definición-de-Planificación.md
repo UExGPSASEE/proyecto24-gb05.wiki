@@ -22,6 +22,9 @@
 | **Test e Integración (T&I)**       | 280                 |
 | **Despliegue (D)**                 | 56                  |
 
+![{96DB74ED-5551-40D2-8564-AFD47AA2DAE3}](https://github.com/user-attachments/assets/d8a047a7-0af3-48d9-830e-2ca195489962)
+
+
 Este desglose muestra el esfuerzo total requerido en cada fase clave del desarrollo, asegurando que se cumplan los objetivos del proyecto con la correcta asignación de recursos.
 
 ---
@@ -46,6 +49,8 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 | **CU3: 👥 Cambio de usuario**          |          |          |          |          | R A&D 7.75  | IMP 10.34| TI D 7.75|
 | **CU13: ❤️ Seleccionar favoritos**     |          |          |          |          | R A&D 5.17  | IMP 6.89 | TI D 5.17|
 | **CU15: 📑 Ver lista de favoritos**    |          |          |          |          | R A&D 6.46  | IMP 8.62 | TI D 6.46|
+
+![{AC8FDB4F-4759-43E1-BF80-6B20F872A8CD}](https://github.com/user-attachments/assets/cf58b3e5-2a07-425c-a968-debaf1750217)
 
 ---
 
