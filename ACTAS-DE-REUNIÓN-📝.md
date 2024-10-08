@@ -20,5 +20,5 @@
 - Hacer la planificación más específica con respecto al proyecto. 📊
 - Esperar a decisiones del cliente sobre requisitos del proyecto. ⏳
 
-# ACTA DE REUNIÓN 12 📝
+# ACTA DE REUNIÓN 2 📝
 ##      No realizada aun...
