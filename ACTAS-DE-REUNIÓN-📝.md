@@ -1,4 +1,4 @@
-# ACTA DE REUNIÓN 📝
+# ACTA DE REUNIÓN 1 📝
 
 **Participantes:**
 - Jorge Valle Neila
@@ -18,3 +18,6 @@
 ## Decisiones: 
 - Hacer la planificación más específica con respecto al proyecto. 📊
 - Esperar a decisiones del cliente sobre requisitos del proyecto. ⏳
+
+# ACTA DE REUNIÓN 12 📝
+##      No realizada aun
