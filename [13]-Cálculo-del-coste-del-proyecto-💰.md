@@ -38,6 +38,6 @@ El proyecto está planificado para durar **7 semanas**, dividido en **7 iteracio
 | **Iteración 2** | 71.28%                | 77.09%                    | 81.63%                    |
 | **Iteración 3** | 77.71%                | 92.91%                    | 96.37%                    |
 | **Iteración 4** | 80.00%                | 74.07%                    | 77.32%                    |
-| **Iteración 5** | 88.80%                | 81.65%                    | 95.47%                    |
-| **Iteración 6** | 64.51%                | 60.46%                    | 63.74%                    |
+| **Iteración 5** | 88.80%                | 78.63%                    | 83.05%                    |
+| **Iteración 6** | 64.51%                | 63.47%                    | 81.78%                    |
 | **Iteración 7** | 32.14%                | 25.68%                    | 34.26%                    |
