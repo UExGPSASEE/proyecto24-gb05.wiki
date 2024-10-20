@@ -52,6 +52,98 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 
 ![{AC8FDB4F-4759-43E1-BF80-6B20F872A8CD}](https://github.com/user-attachments/assets/cf58b3e5-2a07-425c-a968-debaf1750217)
 
+# Iteración 1: 33.59 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU1: R AD   | 6.46      | 6.46                       |                          |                          |
+| CU5: R AD   | 7.75      |                            |                          | 7.75                     |
+| CU8: R AD   | 5.17      | 5.17                       |                          |                          |
+| CU9: R AD   | 6.46      |                            | 6.46                     |                          |
+| CU16: R AD  | 7.75      |                            | 7.75                     |                          |
+| **Total por miembro** | **33.59** | **11.63 h**                  | **14.21 h**                | **7.75 h**               |
+
+# Iteración 2: 56.44 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU1: IMP    | 8.62      |                            |                          | 8.62                     |
+| CU5: IMP    | 10.34     |                            | 10.34                    |                          |
+| CU8: IMP    | 6.89      |                            |                          | 6.89                     |
+| CU9: IMP    | 8.62      | 8.62                       |                          |                          |
+| CU16: IMP   | 10.34     | 10.34                      |                          |                          |
+| CU20: R AD  | 6.46      |                            | 6.46                     |                          |
+| CU10: R AD  | 5.17      |                            | 5.17                     |                          |
+| **Total por miembro** | **56.44** | **18.96 h**                  | **21.97 h**                | **15.51 h**              |
+
+# Iteración 3: 65.46 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU1: TI     | 5.38      |                            | 5.38                     |                          |
+| CU5: TI     | 6.46      | 6.46                       |                          |                          |
+| CU8: TI     | 4.31      |                            |                          | 4.31                     |
+| CU9: TI     | 5.38      |                            |                          | 5.38                     |
+| CU16: TI    | 6.46      |                            | 6.46                     |                          |
+| CU20: IMP   | 8.62      |                            |                          | 8.62                     |
+| CU10: IMP   | 6.89      |                            | 6.89                     |                          |
+| CU6: R AD   | 7.75      | 7.75                       |                          |                          |
+| CU7: R AD   | 7.75      |                            |                          | 7.75                     |
+| CU2: R AD   | 6.46      | 6.46                       |                          |                          |
+| **Total por miembro** | **65.46** | **20.67 h**                  | **26.48 h**                | **18.31 h**              |
+
+# Iteración 4: 57.08 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU20: TI    | 5.38      |                            |                          | 5.38                     |
+| CU10: TI    | 4.31      |                            | 4.31                     |                          |
+| CU6: IMP    | 10.34     | 9.65                       |                          | 0.69                     |
+| CU7: IMP    | 10.34     |                            | 10.34                    |                          |
+| CU2: IMP    | 8.62      |                            |                          | 8.62                     |
+| CU12: R AD  | 5.17      | 5.17                       |                          |                          |
+| CU11: R AD  | 6.46      | 6.46                       |                          |                          |
+| CU17: R AD  | 6.46      |                            | 6.46                     |                          |
+| **Total por miembro** | **57.08** | **21.28 h**                  | **21.11 h**                | **14.69 h**              |
+
+# Iteración 5: 61.81 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU6: TI     | 6.46      |                            |                          | 6.46                     |
+| CU7: TI     | 6.46      |                            |                          | 6.46                     |
+| CU2: TI     | 5.38      | 2.52                       |                          | 2.86                     |
+| CU12: IMP   | 6.89      | 6.89                       |                          |                          |
+| CU11: IMP   | 8.62      |                            |                          | 8.62                     |
+| CU17: IMP   | 8.62      |                            |                          | 8.62                     |
+| CU3: R AD   | 7.75      | 7.75                       |                          |                          |
+| CU13: R AD  | 5.17      |                            | 5.17                     |                          |
+| CU15: R AD  | 6.46      | 6.46                       |                          |                          |
+| **Total por miembro** | **65.03** | **23.62 h**                  | **22.41 h**                | **15.78 h**              |
+
+# Iteración 6: 52.08 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU1: D      | 1.07      |                            |                          | 1.07                     |
+| CU5: D      | 1.29      |                            |                          | 1.29                     |
+| CU8: D      | 0.86      |                            | 0.86                     |                          |
+| CU20: D     | 1.07      |                            |                          | 1.07                     |
+| CU10: D     | 0.86      |                            |                          | 0.86                     |
+| CU6: D      | 1.29      |                            |                          | 1.29                     |
+| CU7: D      | 1.29      |                            |                          | 1.29                     |
+| CU2: D      | 1.07      |                            |                          | 1.07                     |
+| CU12: TI    | 4.31      |                            |                          | 4.31                     |
+| CU11: TI    | 5.38      | 3.16                       |                          | 2.22                     |
+| CU17: TI    | 5.38      | 5.38                       |                          |                          |
+| CU3: IMP    | 10.34     |                            | 10.34                    |                          |
+| CU13: IMP   | 6.89      |                            |                          | 6.89                     |
+| CU15: IMP   | 8.62      | 8.62                       |                          |                          |
+| CU9: D      | 1.07      |                            |                          | 1.07                     |
+| CU16: D     | 1.29      |                            |                          | 1.29                     |
+| **Total por miembro** | **52.08** | **17.16 h**                  | **18.09 h**                | **15.54 h**              |
+
+
 **Project Manajer:**
 ![{65A92D55-669A-4A85-9B84-63098744E056}](https://github.com/user-attachments/assets/67feca1f-b16f-48df-83e0-3e33ad43038e)
 
