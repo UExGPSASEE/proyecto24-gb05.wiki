@@ -143,6 +143,18 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 | CU16: D     | 1.29      |                            |                          | 1.29                     |
 | **Total por miembro** | **52.08** | **17.16 h**                  | **18.09 h**                | **15.54 h**              |
 
+## Iteración 7: 22.38 horas 🕒
+
+| **Tarea**   | **Horas** | **Arquitecto de Software** | **Desarrollador Senior** | **Desarrollador Junior** |
+|-------------|-----------|----------------------------|--------------------------|--------------------------|
+| CU12: D     | 0.86      |                            | 0.86                     |                          |
+| CU11: D     | 1.07      |                            |                          | 1.07                     |
+| CU17: D     | 1.07      |                            |                          | 1.07                     |
+| CU3: TI D   | 7.75      | 3.38                       |                          | 4.37                     |
+| CU13: TI D  | 5.17      | 5.17                       |                          |                          |
+| CU15: TI D  | 6.46      |                            | 6.46                     |                          |
+| **Total por miembro** | **22.38** | **8.55 h**                  | **7.32 h**                | **6.51 h**               |
+
 
 **Project Manajer:**
 ![{65A92D55-669A-4A85-9B84-63098744E056}](https://github.com/user-attachments/assets/67feca1f-b16f-48df-83e0-3e33ad43038e)
