@@ -12,7 +12,7 @@
 <p>En Jira, hemos hecho las siguientes adaptaciones:</p>
 <ul>
     <li><strong>Caso de Uso:</strong> En Jira, se han representado como "Tareas Épicas" o "Epics" 📊. Cada caso de uso está compuesto por múltiples tareas relacionadas con las disciplinas del ciclo de vida del software.</li>
-    <li><strong>Disciplina:</strong> Las disciplinas del modelo UP (Análisis, Diseño, Implementación, etc.) se han convertido en "Historias de Usuario" dentro de Jira, que se subdividen en tareas y subtareas 📝.</li>
+    <li><strong>Disciplina:</strong> Las disciplinas del modelo UP (Análisis, Diseño, Implementación, etc.) se han convertido en "Historias de Usuario" dentro de Jira, que se subdividen en subtareas 📝.</li>
     <li><strong>Iteración:</strong> Las iteraciones UP se han definido como "Sprints" 🕒. Cada Sprint se corresponde con una semana de trabajo.</li>
 </ul>
 
