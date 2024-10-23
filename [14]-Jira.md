@@ -1,23 +1,3 @@
-* Ángel Urbina Bello - Señor Blanco
-* Jorge Valle Neila - Señor Marrón
-* Martín Iglesias López - Señor Naranja
-* Javier Arias Rodríguez - Señor Azul
-
-
-       PM         AS         DS        DJ 
-1 | SrBlanco | SrMarrón | SrNaranja | SrAzul 
-
-2 | SrMarrón | SrNaranja | SrAzul | SrBlanco 
-
-3 | SrNaranja | SrAzul | SrBlanco | SrMarrón 
-
-4 | SrAzul | SrBlanco | SrMarrón | SrNaranja 
-
-5 | SrBlanco | SrNaranja | SrMarrón | SrAzul 
-
-6 | SrMarron | SrBlanco | SrNaranja | SrAzul 
-
-7 | SrAzul | SrMarrón | SrBlanco | SrNaranja 
 
 <h1>🚀 Gestión del Progreso del Proyecto Web: Metodología UP y Uso de Jira 🛠️</h1>
 
@@ -177,7 +157,7 @@
             <td>SrMarrón</td>
             <td>SrNaranja</td>
             <td>SrAzul</td>
-            <td>R1, R5, R9, R13</td>
+            <td>CU1, CU5, CU8, CU9, CU16</td>
         </tr>
         <tr>
             <td>2</td>
@@ -185,7 +165,7 @@
             <td>SrNaranja</td>
             <td>SrAzul</td>
             <td>SrBlanco</td>
-            <td>R2, R6, R7, R8</td>
+            <td>CU1, CU5, CU8, CU9, CU16, CU20, CU10</td>
         </tr>
         <tr>
             <td>3</td>
@@ -193,7 +173,7 @@
             <td>SrAzul</td>
             <td>SrBlanco</td>
             <td>SrMarrón</td>
-            <td>R3, R10, R11, R12</td>
+            <td>CU1, CU5, CU8, CU9, CU16, CU20, CU10, CU6, CU7, CU2</td>
         </tr>
         <tr>
             <td>4</td>
@@ -201,7 +181,7 @@
             <td>SrBlanco</td>
             <td>SrMarrón</td>
             <td>SrNaranja</td>
-            <td>R4, R14, R15, R16</td>
+            <td>CU20, CU10, CU6, CU7, CU2, CU12, CU11, CU17</td>
         </tr>
         <tr>
             <td>5</td>
@@ -209,7 +189,7 @@
             <td>SrNaranja</td>
             <td>SrMarrón</td>
             <td>SrAzul</td>
-            <td>R4, R14, R15, R16</td>
+            <td>CU6, CU7, CU2, CU12, CU11, CU17, CU3, CU13, CU15</td>
         </tr>
         <tr>
             <td>6</td>
@@ -217,7 +197,7 @@
             <td>SrBlanco</td>
             <td>SrNaranja</td>
             <td>SrAzul</td>
-            <td>R4, R14, R15, R16</td>
+            <td>CU20, CU10, CU6, CU7, CU2, CU12, CU11, CU17, CU3, CU13, CU15</td>
         </tr>
         <tr>
             <td>7</td>
@@ -225,7 +205,7 @@
             <td>SrMarron</td>
             <td>SrBlanco</td>
             <td>SrNaranja</td>
-            <td>R4, R14, R15, R16</td>
+            <td>CU1, CU5, CU8, CU9, CU16, CU12, CU11, CU17, CU3, CU13, CU15</td>
         </tr>
     </tbody>
 </table>
