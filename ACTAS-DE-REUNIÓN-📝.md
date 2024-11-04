@@ -20,6 +20,7 @@
 - Hacer la planificación más específica con respecto al proyecto. 📊
 - Esperar a decisiones del cliente sobre requisitos del proyecto. ⏳
 
+---
 
 # ACTA DE REUNIÓN 2 📝
 
@@ -43,3 +44,75 @@
 ## Decisiones: 
 - Seguir con la misma estructura y cálculos. 📊
 - Cambiar pequeños aspectos de la documentación. ✏️
+
+---
+
+# ACTA DE REUNIÓN 3 📝
+
+**Participantes:**
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
+-------------------------  
+- Javier Berrocal  
+-------------------------  
+**Fecha:** 07 - 10 - 2024 📅
+
+**Objetivo:** Continuación del proyecto. 🎯
+
+## Temas:
+
+*No se han discutido temas específicos en esta reunión.*
+
+## Decisiones: 
+- Seguir con la metodología de la asignatura para el proyecto. 📊
+
+
+---
+
+# ACTA DE REUNIÓN 4 📝
+
+**Participantes:**
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
+-------------------------  
+- José Manuel García Alonso  
+-------------------------  
+**Fecha:** 21 - 10 - 2024 📅
+
+**Objetivo:** Seguimiento de la planificación del proyecto y actualización sobre el uso de Jira. 🎯
+
+## Temas:
+1. Revisión de la planificación y su cumplimiento. 📅
+2. Introducción y dudas sobre el uso de Jira en la gestión del proyecto. 💻
+
+## Decisiones: 
+- Seguir con la metodología de la asignatura para el proyecto. 📊
+
+
+---
+
+# ACTA DE REUNIÓN 5 📝
+
+**Participantes:**
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
+-------------------------  
+- José Manuel García Alonso  
+-------------------------  
+**Fecha:** 28 - 10 - 2024 📅
+
+**Objetivo:** Seguimiento de la planificación del proyecto y actualización sobre el uso de GitHub. 🎯
+
+## Temas:
+1. Revisión de la planificación y ajuste de cronograma. 📅
+2. Discusión sobre la colaboración y organización del código en GitHub. 💻
+
+## Decisiones: 
+- Seguir con la metodología de la asignatura para el proyecto. 📊
+
