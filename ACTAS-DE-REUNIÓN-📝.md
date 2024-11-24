@@ -116,3 +116,71 @@
 ## Decisiones: 
 - Seguir con la metodología de la asignatura para el proyecto. 📊
 
+---
+
+# ACTA DE REUNIÓN 6 📝
+
+**Participantes:**
+Jorge Valle Neila
+Ángel Urbina Bello
+Javier Arias Rodríguez
+Martín Iglesias López
+-------------------------  
+- José Manuel García Alonso  
+-------------------------  
+**Fecha: 04 - 12 - 2024** 📅
+
+**Objetivo:** Continuar aprendiendo sobre Git y su integración en la planificación del proyecto. 🎯
+
+**Temas:**
+Revisión y aprendizaje sobre el uso de Git. ❓
+Decidir cómo integrar Git con la planificación del proyecto. 🔍
+**Decisiones:**
+Utilizar ramas específicas para cada funcionalidad según la planificación. 📊
+Realizar revisiones de código mediante pull requests antes de integrar cambios. 🔄
+Establecer una rama principal main como base estable del proyecto. 🌟
+
+---
+
+# ACTA DE REUNIÓN 7 📝
+
+**Participantes:**
+Jorge Valle Neila
+Ángel Urbina Bello
+Javier Arias Rodríguez
+Martín Iglesias López
+-------------------------  
+- José Manuel García Alonso  
+-------------------------  
+**Fecha: 11 - 12 - 2024** 📅
+
+**Objetivo:** Seguimiento del trabajo y revisión de tareas actuales. 🎯
+
+**Temas:**
+No se han discutido temas específicos en esta reunión.
+
+**Decisiones:**
+Continuar con el enfoque y metodología establecidos. 📊
+
+---
+
+# ACTA DE REUNIÓN 8 📝
+
+**Participantes:**
+Jorge Valle Neila
+Ángel Urbina Bello
+Javier Arias Rodríguez
+Martín Iglesias López
+-------------------------  
+- José Manuel García Alonso  
+-------------------------  
+**Fecha: 18 - 12 - 2024** 📅
+
+**Objetivo:** Ajustar fallos en la gestión del proyecto con Git según las recomendaciones del profesor. 🎯
+
+**Temas:**
+Identificar errores en el flujo de trabajo de Git. ❓
+Implementar mejoras según las recomendaciones del profesor. 🔍
+**Decisiones:**
+Arreglar los fallos detectados en la gestión del proyecto con Git. 🔄
+Seguir las buenas prácticas y estrategias sugeridas por el profesor. 🌟
