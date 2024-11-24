@@ -121,10 +121,10 @@
 # ACTA DE REUNIÓN 6 📝
 
 **Participantes:**
-Jorge Valle Neila
-Ángel Urbina Bello
-Javier Arias Rodríguez
-Martín Iglesias López
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
 -------------------------  
 - José Manuel García Alonso  
 -------------------------  
@@ -145,10 +145,10 @@ Establecer una rama principal main como base estable del proyecto. 🌟
 # ACTA DE REUNIÓN 7 📝
 
 **Participantes:**
-Jorge Valle Neila
-Ángel Urbina Bello
-Javier Arias Rodríguez
-Martín Iglesias López
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
 -------------------------  
 - José Manuel García Alonso  
 -------------------------  
@@ -167,10 +167,10 @@ Continuar con el enfoque y metodología establecidos. 📊
 # ACTA DE REUNIÓN 8 📝
 
 **Participantes:**
-Jorge Valle Neila
-Ángel Urbina Bello
-Javier Arias Rodríguez
-Martín Iglesias López
+- Jorge Valle Neila
+- Ángel Urbina Bello
+- Javier Arias Rodríguez
+- Martín Iglesias López  
 -------------------------  
 - José Manuel García Alonso  
 -------------------------  
