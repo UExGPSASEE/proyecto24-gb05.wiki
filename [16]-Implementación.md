@@ -168,6 +168,14 @@ Los métodos de la API probados en Postman incluyen:
 
 ![Captura de pantalla 2024-11-24 192313](https://github.com/user-attachments/assets/c519e802-ffc4-4498-bad6-7719b3e833c4)
 
+#### **En caso de no poder acceder al enlace adjuntamos fotos:**
+
+![image](https://github.com/user-attachments/assets/95bc52f0-f69d-40e9-b127-f9e00e11c79d)
+-Pruebas ejecutadas.
+![image](https://github.com/user-attachments/assets/1e64a7f1-1d64-4dd5-8516-af1740cf1d13)
+-Prueba individual ejecutada.
+
+
 
 #### **Ventajas del Uso de Postman:**
 - Permite realizar pruebas de manera rápida y efectiva sobre los endpoints de la API.
