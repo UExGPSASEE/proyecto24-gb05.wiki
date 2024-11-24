@@ -155,11 +155,67 @@ La interfaz de usuario:
 
 ---
 
-4. [Flujo de Trabajo en Git](#flujo-de-trabajo-en-git)
-   - Estrategia de Branching
-   - Modelo GitFlow
-   - Uso de la Rama Main/Develop
-   - Convenciones para Nombres de Ramas
+## 4. [Flujo de Trabajo en Git](#flujo-de-trabajo-en-git)
+   # 🌟 Ramas Usadas en el Proyecto
+
+### 1. **`main`** 🏁
+- **Descripción:** 
+  - Es la **rama principal** del repositorio.
+  - Contiene la **versión final y estable** del código, lista para ser lanzada a producción.
+- **Objetivo:** 
+  - Todo el código en esta rama debe estar completamente probado y validado.
+  - Representa el estado del proyecto en producción.
+- **Cuándo fusionar cambios en `main`:**
+  - Solo se actualiza cuando una nueva versión del proyecto está lista para su despliegue.
+
+---
+
+### 2. **`develop`** 🚀
+- **Descripción:** 
+  - Es la **rama de desarrollo**.
+  - Actúa como un puente entre las ramas de funcionalidad (`feature`) y la rama principal (`main`).
+- **Objetivo:** 
+  - Aquí se integran todas las nuevas funcionalidades y correcciones de errores después de haber sido probadas.
+- **Cuándo fusionar cambios en `develop`:**
+  - Cada vez que una rama `feature` finaliza su desarrollo y pasa las revisiones.
+
+---
+
+### 3. **`feature`** ✨
+- **Descripción:** 
+  - Son ramas que se utilizan para implementar nuevas funcionalidades o realizar cambios específicos.
+  - Estas ramas parten de `develop` y, al finalizar el trabajo, se fusionan de nuevo en `develop`.
+- **Objetivo:** 
+  - Permitir a los desarrolladores trabajar en paralelo sin afectar la rama de desarrollo estable.
+- **Convención de nombres:**
+  - `feature/nombre-de-la-funcionalidad`, por ejemplo: `feature/login`, `feature/registro`.
+- **Cuándo eliminar una rama `feature`:**
+  - Después de que los cambios hayan sido revisados, aprobados y fusionados en `develop`.
+
+---
+
+### 🛠️ **Flujo General de Trabajo**
+1. Se crea una nueva rama `feature/nombre-funcionalidad` desde `develop`.
+2. Se desarrolla y se realiza el trabajo necesario en la rama `feature`.
+3. Una vez completado, se realizan pruebas en la rama `feature`.
+4. Se fusiona la rama `feature` en `develop` mediante un Pull Request (PR).
+5. Cuando se decide realizar un despliegue, se fusiona `develop` en `main`.
+
+---
+
+### Ejemplo de Flujo
+```plaintext
+main -----------------------*----------> (Producción)
+                            ^
+                            |
+                          (merge)
+                          develop ------*---*---*---->
+                             |          ^
+                             |          |
+                             |     (merge PR)
+                             |         
+                     feature/login ----->
+
 5. [Comandos de Git Esenciales](#comandos-de-git-esenciales)
    - Inicialización del Repositorio
    - Clonación
