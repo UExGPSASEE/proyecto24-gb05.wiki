@@ -1,4 +1,4 @@
-# 📚 Documentación del Proyecto - Gestión mediante GIT
+# 📚  Gestión mediante GIT
 
 ## 📝 Índice
 1. [📖 Introducción](#📖-introducción)
