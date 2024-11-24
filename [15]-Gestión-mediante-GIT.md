@@ -382,6 +382,23 @@ graph TD;
     feature2 --> develop;
     develop --> main;
 
+Aquí están los diagrama de flujo pertenecientes a los 4 repositorios después de hacer el ultimo merge no fast forward de develop a main
+![1](https://github.com/user-attachments/assets/a1934f91-09c1-4227-a43a-ab0e41dd70b4)
+
+Estructura perteneciente a repositorio de calificaciones
+![estructura calificaciones](https://github.com/user-attachments/assets/75dcb741-102d-4130-b960-be2f208a1802)
+
+Estructura perteneciente a repositorio de Contenidos
+![estructura contenido](https://github.com/user-attachments/assets/334ad8f9-df99-44f0-991e-82e27120dfd4)
+
+Estructura perteneciente a repositorio de Usuarios
+![estructura usuarios](https://github.com/user-attachments/assets/dd31a81f-11b7-4c7d-9f76-0742b967dd79)
+
+Estructura perteneciente a repositorio de Frontend (parte 1)
+![frontend 1](https://github.com/user-attachments/assets/41c0bb0b-148e-4da8-8dcc-ad16a4605c25)
+
+Estructura perteneciente a repositorio de Frontend (parte 2)
+![frontend 2](https://github.com/user-attachments/assets/e2181357-969a-431e-8473-04188848bdcd)
 
 
 
