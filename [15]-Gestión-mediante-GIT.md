@@ -205,24 +205,6 @@ La interfaz de usuario:
 
 
 
-5. [Comandos de Git Esenciales](#comandos-de-git-esenciales)
-   - Inicialización del Repositorio
-   - Clonación
-   - Añadir Cambios
-   - Confirmar Cambios (Commits)
-   - Enviar y Obtener Cambios (Push y Pull)
-   - Resolución de Conflictos
-6. [Ramas del Proyecto](#ramas-del-proyecto)
-   - Principales Ramas Utilizadas
-   - Proceso para Crear y Fusionar Ramas
-   - Ejemplo de Ciclo de Vida de una Rama
-7. [Gestión de Conflictos](#gestión-de-conflictos)
-   - Tipos de Conflictos Comunes
-   - Herramientas para Resolver Conflictos
-   - Estrategias de Prevención
-
-
-
 # 🚀 Documentación del Flujo de Trabajo del Proyecto
 
 Esta guía describe de forma detallada el flujo de trabajo implementado en el desarrollo del proyecto, integrando herramientas como **Jira**, **GitHub** y **PyCharm**. Este proceso incluyó la gestión de tareas, la creación y manejo de ramas de código, y la consolidación de cambios en repositorios remotos.
@@ -234,19 +216,19 @@ Esta guía describe de forma detallada el flujo de trabajo implementado en el de
 ### 🔧 1.1. Creación y Configuración de Repositorios
 1. **Creación de Repositorios**:
    - Se crearon los repositorios base en **GitHub**, con los archivos iniciales necesarios.
-   - Al crear un repositorio, se generó automáticamente la rama principal: `main`.
+   - Al crear un repositorio, se generó automáticamente la rama principal: main.
 
 2. **Configuración de la Rama de Desarrollo**:
-   - A partir de la rama `main`, se creó la rama `develop`, utilizada como rama base para el desarrollo.
+   - A partir de la rama main, se creó la rama develop, utilizada como rama base para el desarrollo.
 
 ### ⚠️ 1.2. Resolución de Problemas Iniciales
 - **Problema Detectado**:
   - Los archivos iniciales contenían errores que impedían comenzar el desarrollo.
 - **Solución Aplicada**:
-  1. Se corrigieron los errores directamente en la rama `main`.
+  1. Se corrigieron los errores directamente en la rama main.
   2. Los cambios se sincronizaron:
-     - Haciendo un **merge** de `main` en `develop` en todos los repositorios.
-     - Llevando los cambios de `develop` a todas las ramas relacionadas con las tareas.
+     - Haciendo un **merge** de main en develop en todos los repositorios.
+     - Llevando los cambios de develop a todas las ramas relacionadas con las tareas.
 
 Con estos pasos, los repositorios quedaron preparados para el desarrollo.
 
@@ -274,18 +256,18 @@ Antes de comenzar con el desarrollo, los repositorios se clonaron en **PyCharm**
 
 ### 🌿 3.2. Creación de Ramas por Tarea
 
-Por cada tarea de implementación, se crearon dos ramas nuevas a partir de `develop`:
+Por cada tarea de implementación, se crearon dos ramas nuevas a partir de develop:
 1. **Ramas de Servidores**:
    - Estas ramas pertenecen a uno de los tres repositorios principales:
-     - `usuarios`
-     - `calificaciones`
-     - `contenidos`
+     - usuarios
+     - calificaciones
+     - contenidos
 2. **Ramas del Frontend**:
    - Se creó una rama equivalente en el repositorio de frontend para gestionar los cambios relacionados con la interfaz gráfica.
 
 > **Ejemplo de Convención de Nombres**:
-> - Ramas de servidores: `feature/nombre-tarea-servidor`
-> - Ramas de frontend: `feature/nombre-tarea-frontend`
+> - Ramas de servidores: feature/nombre-tarea-servidor
+> - Ramas de frontend: feature/nombre-tarea-frontend
 
 ---
 
@@ -293,15 +275,17 @@ Por cada tarea de implementación, se crearon dos ramas nuevas a partir de `deve
 
 1. **Sincronización del Proyecto**:
    - Antes de comenzar, se sincronizó el repositorio con:
-     ```bash
+     
+bash
      git update project
-     ```
+
 
 2. **Cambio a la Rama Correspondiente**:
    - Se seleccionó la rama de la tarea específica:
-     ```bash
+     
+bash
      git checkout feature/nombre-tarea
-     ```
+
 
 3. **Modificación de Archivos**:
    - Los archivos relacionados con la tarea se editaron para incluir las funcionalidades necesarias.
@@ -309,15 +293,17 @@ Por cada tarea de implementación, se crearon dos ramas nuevas a partir de `deve
 
 4. **Preparación del Commit**:
    - Se añadieron los cambios al índice y se registraron en el historial del repositorio:
-     ```bash
+     
+bash
      git add .
      git commit -m "Descripción detallada de los cambios realizados"
-     ```
+
    - Antes de realizar un commit por primera vez, se configuró la identidad del usuario:
-     ```bash
+     
+bash
      git config --global user.email "tu_email@ejemplo.com"
      git config --global user.name "Tu Nombre"
-     ```
+
 
 ---
 
@@ -327,23 +313,25 @@ Por cada tarea de implementación, se crearon dos ramas nuevas a partir de `deve
 Por cada tarea completada, se realizaron dos merges:
 
 1. **Primer Merge**:
-   - Se llevó la rama `develop` a la rama de la tarea:
-     ```bash
+   - Se llevó la rama develop a la rama de la tarea:
+     
+bash
      git checkout feature/nombre-tarea
      git merge develop --no-ff
-     ```
+
 
 2. **Segundo Merge**:
-   - Una vez finalizada la tarea, se llevó la rama de la tarea a `develop`:
-     ```bash
+   - Una vez finalizada la tarea, se llevó la rama de la tarea a develop:
+     
+bash
      git checkout develop
      git merge feature/nombre-tarea --no-ff
-     ```
+
 
 ### ⚠️ 4.2. Resolución de Conflictos
 1. **Primer Merge (develop → feature)**:
-   - Si es la primera vez que `develop` se mezcla con una rama de tarea, no suele haber conflictos.
-   - En caso de que `develop` contenga cambios recientes de otras tareas, los conflictos se resolvieron utilizando la herramienta **merge** en PyCharm.
+   - Si es la primera vez que develop se mezcla con una rama de tarea, no suele haber conflictos.
+   - En caso de que develop contenga cambios recientes de otras tareas, los conflictos se resolvieron utilizando la herramienta **merge** en PyCharm.
 
 2. **Segundo Merge (feature → develop)**:
    - Se realizó después de resolver los conflictos en el primer merge.
@@ -353,21 +341,23 @@ Por cada tarea completada, se realizaron dos merges:
 ## ☁️ 5. Publicación de Cambios en el Repositorio Remoto
 
 1. **Subida de Cambios**:
-   - Tras realizar el merge de una tarea en `develop`, se subieron los cambios al repositorio remoto:
-     ```bash
+   - Tras realizar el merge de una tarea en develop, se subieron los cambios al repositorio remoto:
+     
+bash
      git push origin develop
-     ```
+
 
    - **Autenticación**:
      - Se utilizó un token personal generado en GitHub para autenticar el comando.
 
 2. **Consolidación Final**:
-   - Al finalizar todas los sprint, se realizó un merge de `develop` en `main` para garantizar que la rama principal contenga una versión estable:
-     ```bash
+   - Al finalizar todas los sprint, se realizó un merge de develop en main para garantizar que la rama principal contenga una versión estable:
+     
+bash
      git checkout main
      git merge develop --no-ff
      git push origin main
-     ```
+
 
 ---
 
@@ -383,7 +373,7 @@ Por cada tarea completada, se realizaron dos merges:
 
 ## 📊 7. Diagrama del Flujo de Trabajo
 
-```mermaid
+mermaid
 graph TD;
     main --> develop;
     develop --> feature1["Feature - Tarea 1"];
@@ -391,6 +381,11 @@ graph TD;
     feature1 --> develop;
     feature2 --> develop;
     develop --> main;
+
+
+
+
+
 
 
 
