@@ -4,7 +4,7 @@
 Este proyecto está organizado en cuatro componentes principales, cada uno encargado de gestionar un aspecto específico de la aplicación:
 
 - **Usuarios**: Maneja todo lo relacionado con la gestión de usuarios, incluyendo registro, autenticación y administración de perfiles.
-- **Contenidos**: Gestiona los contenidos disponibles en la plataforma, como películas, series, música, etc.
+- **Contenidos**: Gestiona los contenidos disponibles en la plataforma, como películas y series.
 - **Calificaciones**: Permite a los usuarios calificar y comentar sobre los contenidos disponibles.
 - **Frontend**: Se encarga de la interfaz gráfica de la aplicación, permitiendo a los usuarios interactuar con el sistema de manera intuitiva.
 
