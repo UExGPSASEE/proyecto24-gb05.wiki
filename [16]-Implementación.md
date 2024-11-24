@@ -195,7 +195,7 @@ Los métodos de la API probados en Postman incluyen:
 ## 7. Tecnologías y Herramientas 🛠️
 
 ### Backend:
-- **Python 3.x**
+- **Python 3.10**
 - **Flask**: Framework web ligero para manejar solicitudes y respuestas HTTP.
 - **Connexion**: Extensión para crear APIs RESTful basadas en OpenAPI.
 - **SQLAlchemy**: ORM para interactuar con la base de datos.
@@ -204,7 +204,7 @@ Los métodos de la API probados en Postman incluyen:
 ### Frontend:
 - **React**: Biblioteca de JavaScript para construir interfaces de usuario.
 - **React Router**: Manejo de rutas en aplicaciones React.
-- **JavaScript ES6+**
+- **JavaScript**
 - **HTML5 y CSS3**
 
 ---
