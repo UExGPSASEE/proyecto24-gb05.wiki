@@ -135,10 +135,52 @@ Las pruebas unitarias utilizan el marco **PyUnit** para garantizar la funcionali
 - **Archivo de Pruebas**: `test_default_controller.py`.
 - **Función**: Verifica la funcionalidad de `default_controller.py` en los componentes de contenidos y calificaciones.
 
-### 6.2 Beneficios de las Pruebas Unitarias
+---
+
+### 6.2 Pruebas de Usuarios con Postman
+Además de las pruebas unitarias, el componente de **Usuarios** tiene pruebas documentadas y ejecutadas en **Postman**. 
+
+#### **Enlace al Workspace:**
+[Postman Workspace - ASEE](https://galactic-sunset-846406.postman.co/workspace/ASEE~268d0f4d-e996-49e4-bbea-0349acca66b5/overview)  
+> Ambos profesores de la asignatura han sido invitados a este espacio para poder acceder y visualizar las pruebas realizadas.
+
+#### **Métodos Probados:**
+Los métodos de la API probados en Postman incluyen:
+
+- **POST**  
+  - Registro de Usuario  
+  - Autenticación de Usuario  
+  - Crear Perfil  
+  - Agregar Método de Pago  
+  - Agregar Película a Favoritos  
+
+- **GET**  
+  - Obtener Datos de Usuario  
+  - Mostrar Películas Favoritas  
+
+- **PUT**  
+  - Cambiar Perfil  
+  - Modificar Datos de Usuario  
+
+- **DELETE**  
+  - Eliminar Usuario  
+
+
+![Captura de pantalla 2024-11-24 192313](https://github.com/user-attachments/assets/c519e802-ffc4-4498-bad6-7719b3e833c4)
+
+
+#### **Ventajas del Uso de Postman:**
+- Permite realizar pruebas de manera rápida y efectiva sobre los endpoints de la API.
+- Facilita la documentación de las pruebas para su revisión y replicación.
+- Garantiza que los métodos clave del componente de usuarios funcionen correctamente.
+
+---
+
+### 6.3 Beneficios de las Pruebas
 - **Fiabilidad**: Aseguran que los componentes funcionen según lo esperado.
 - **Detección Temprana**: Ayudan a identificar y corregir errores de manera eficiente.
 - **Mantenimiento**: Facilitan la actualización y mejora de los componentes sin introducir fallos.
+
 
 ---
 
