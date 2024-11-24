@@ -382,8 +382,7 @@ graph TD;
     feature2 --> develop;
     develop --> main;
 
-Aquí están los diagrama de flujo pertenecientes a los 4 repositorios después de hacer el ultimo merge no fast forward de develop a main
-![1](https://github.com/user-attachments/assets/a1934f91-09c1-4227-a43a-ab0e41dd70b4)
+**Aquí están los diagrama de flujo pertenecientes a los 4 repositorios después de hacer el ultimo merge no fast forward de develop a main**
 
 Estructura perteneciente a repositorio de calificaciones
 ![estructura calificaciones](https://github.com/user-attachments/assets/75dcb741-102d-4130-b960-be2f208a1802)
@@ -399,6 +398,105 @@ Estructura perteneciente a repositorio de Frontend (parte 1)
 
 Estructura perteneciente a repositorio de Frontend (parte 2)
 ![frontend 2](https://github.com/user-attachments/assets/e2181357-969a-431e-8473-04188848bdcd)
+
+# 📘 Git y GitHub en el Proyecto
+
+## 📂 Vista de Ramas y Log de Commits
+![Vista de Ramas]![1](https://github.com/user-attachments/assets/f0eefc7c-15ab-4359-817d-3392ebfc71cf)
+
+- **Descripción**:
+  - La captura muestra las ramas locales (`main`, `develop`, y `feature`) y las remotas (`origin`).
+  - Se puede observar el log de commits con mensajes detallados, los usuarios involucrados, y las relaciones entre las ramas mediante las líneas de conexión.
+  - La rama `develop` es la actual (HEAD).
+
+- **Operaciones importantes**:
+  - **Cambiar de rama**: Haciendo clic derecho en una rama y seleccionando `Checkout`.
+  - **Sincronizar ramas**: Opción `Pull into 'develop'` para obtener los cambios remotos.
+
+---
+
+## 🔀 Realizar un Merge entre Ramas
+### Menú Merge en PyCharm
+![Menú Merge]![2](https://github.com/user-attachments/assets/a90f3c83-ac8b-4d64-81ec-0b8a54b266bc)
+
+- **Descripción**:
+  - Desde el menú `Git > Merge...` se inicia el proceso de combinación entre ramas.
+  - Este flujo permite mezclar los cambios de una rama secundaria (como `feature`) con ramas principales (`develop` o `main`).
+
+---
+
+### Configuración de Merge
+![Configuración de Merge]![3](https://github.com/user-attachments/assets/001e392a-57b1-46f2-9387-382115b73f48)
+
+- **Descripción**:
+  - Se selecciona la rama fuente (`main` o `feature`) y la rama destino (`develop` o `main`).
+  - La opción `--no-ff` fuerza la creación de un commit para documentar el merge.
+
+---
+
+## 🔄 Confirmación de Merge
+![Confirmación de Merge]![4](https://github.com/user-attachments/assets/545dddca-7ee5-4ab2-83e4-6d0bb937af3b)
+
+- **Descripción**:
+  - Aquí se confirma el mensaje de merge, permitiendo un registro claro de los cambios realizados.
+  - El mensaje utilizado es descriptivo: `Mezclando main en develop` o `Mezclando develop en main`.
+
+---
+
+## 🌟 Cambiar de Rama
+![Cambio de Rama]![5](https://github.com/user-attachments/assets/c9370e2c-28f4-4786-8a9d-fd3e6486adba)
+
+- **Descripción**:
+  - Para trabajar en una rama específica, se selecciona `Checkout` sobre la rama deseada.
+  - Esto asegura que los cambios futuros se realicen sobre la rama activa.
+
+---
+
+## 🚀 Push de Cambios al Repositorio Remoto
+![Menú Push]![6](https://github.com/user-attachments/assets/bd10bb17-78b4-42d6-9263-38d7d871bf50)
+
+- **Descripción**:
+  - Opción `Git > Push` para subir los cambios realizados en local al repositorio remoto en GitHub.
+  - Este paso asegura que los cambios estén disponibles para otros colaboradores.
+
+---
+
+### Ventana de Confirmación de Push
+![Confirmación de Push]![7](https://github.com/user-attachments/assets/8a6c79f3-4b5d-4989-8be2-c38c576521ba)
+
+- **Descripción**:
+  - La ventana lista los commits que se subirán al repositorio remoto.
+  - Se detalla cada cambio con su respectivo mensaje y los archivos modificados.
+  - El botón `Push` confirma el envío.
+
+---
+
+## 📈 Cambios Finales Subidos
+![Resumen de Cambios]![8](https://github.com/user-attachments/assets/01720fb5-c155-4ece-8000-4178aca3bfc5)
+
+- **Descripción**:
+  - Indica que tres archivos se actualizaron a través de siete commits.
+  - Proporciona un enlace para inspeccionar el historial de cambios en GitHub.
+
+---
+
+## 🔄 Merge de develop a main
+![Merge develop a main]![9](https://github.com/user-attachments/assets/82954651-8c45-4915-8635-820c9db7460c)
+
+- **Descripción**:
+  - La operación combina los cambios acumulados en `develop` hacia la rama principal `main`.
+  - Es el paso final para integrar nuevas funcionalidades o versiones estables.
+
+---
+
+## 🚀 Confirmación de Push Final
+
+![Push Final]![11](https://github.com/user-attachments/assets/d69d5d2d-bc0d-4c4d-ae5d-86a43bbe53e4)
+
+- **Descripción**:
+  - La notificación confirma que 8 commits se han subido exitosamente a la rama remota `origin/main`.
+  - Este mensaje asegura que los cambios locales han sido integrados correctamente en el repositorio remoto.
+
 
 
 
