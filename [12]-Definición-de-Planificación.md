@@ -50,7 +50,8 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 | **CU13: ❤️ Seleccionar favoritos**     |          |          |          |          | R A&D 5.17  | IMP 6.89 | TI D 5.17|
 | **CU15: 📑 Ver lista de favoritos**    |          |          |          |          | R A&D 6.46  | IMP 8.62 | TI D 6.46|
 
-![{AC8FDB4F-4759-43E1-BF80-6B20F872A8CD}](https://github.com/user-attachments/assets/cf58b3e5-2a07-425c-a968-debaf1750217)
+![Captura de pantalla 2024-11-24 200145](https://github.com/user-attachments/assets/f79dd02e-dbf5-418b-8215-baf640055e1c)
+
 
 # Iteración 1: 33.59 horas 🕒
 
