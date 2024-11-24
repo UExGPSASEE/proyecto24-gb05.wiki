@@ -45,7 +45,7 @@ Este desglose muestra el esfuerzo total requerido en cada fase clave del desarro
 | **CU2: ✏️ Modificación de datos**      |          |          | R A&D 6.46  | IMP 8.62 | TI 5.38  | D 1.07   |          |
 | **CU12: 💬 Comentar contenidos**       |          |          |          | R A&D 5.17  | IMP 6.89 | TI 4.31  | D 0.86   |
 | **CU11: 📊 Ver ratings y comentarios** |          |          |          | R A&D 6.46  | IMP 8.62 | TI 5.38  | D 1.07   |
-| **CU17: ❌ Eliminar método de pago**   |          |          |          | R A&D 6.46  | IMP 8.62 | TI 5.38  | D 1.07   |
+| **CU17: ❌ Crear perfil**   |          |          |          | R A&D 6.46  | IMP 8.62 | TI 5.38  | D 1.07   |
 | **CU3: 👥 Cambio de usuario**          |          |          |          |          | R A&D 7.75  | IMP 10.34| TI D 7.75|
 | **CU13: ❤️ Seleccionar favoritos**     |          |          |          |          | R A&D 5.17  | IMP 6.89 | TI D 5.17|
 | **CU15: 📑 Ver lista de favoritos**    |          |          |          |          | R A&D 6.46  | IMP 8.62 | TI D 6.46|
