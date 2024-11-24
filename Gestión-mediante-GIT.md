@@ -51,8 +51,111 @@ Un commit es una captura de los cambios realizados en el proyecto. Es un punto d
 - Información del autor y la fecha.
 
 3. [Estructura del Repositorio](#estructura-del-repositorio)
-   - Directorios Principales
-   - Archivos Esenciales (.gitignore, README.md, etc.)
+###**- Directorios Principales**
+### **Servidor `calificaciones`:**
+- **Raíz:**
+  - `.dockerignore`, `.gitignore`, `.travis.yml`, `Dockerfile`: Configuración de Docker, git y CI/CD.
+  - `calificaciones.yaml`: Archivo de especificación OpenAPI.
+  - `requirements.txt`, `setup.py`: Gestión de dependencias.
+  - `README.md`: Documentación del proyecto.
+- **Directorios Importantes:**
+  - `openapi_server`:
+    - **`controllers`**: Contiene `default_controller.py` y `security_controller.py`, que implementan la lógica principal del servidor y las rutas API.
+    - **`models`**: Incluye modelos ORM como `calificacion.py`, que representan las entidades de la base de datos.
+    - **Otros archivos**: 
+      - `CRUD_calificaciones.py`, `databaseCalificaciones.py`, `database_logica.py` manejan operaciones de base de datos y CRUD.
+
+### **Servidor `contenidos`:**
+- **Raíz:**
+  - Archivos similares a `calificaciones` como `.gitignore`, `Dockerfile`, y `contenidos.yaml` (archivo OpenAPI).
+  - Configuración CI/CD y manejo de dependencias (`requirements.txt`, `tox.ini`, etc.).
+- **Directorios Importantes:**
+  - `openapi_server`:
+    - **`controllers`**: `default_controller.py` y `security_controller.py` manejan rutas relacionadas con contenidos (por ejemplo, catálogo, reproducción).
+    - **`models`**: Contiene `contenido.py` y otros modelos que mapean las tablas de contenidos en la base de datos.
+    - **Otros archivos**:
+      - `CRUD_contenidos.py`, `databaseContenido.py` gestionan las operaciones de base de datos y CRUD.
+
+### **Servidor `usuarios`:**
+- **Raíz:**
+  - Estructura similar a los anteriores (`.gitignore`, `Dockerfile`, `usuarios.yaml`).
+  - Archivos esenciales como `requirements.txt` y `README.md`.
+- **Directorios Importantes:**
+  - `openapi_server`:
+    - **`controllers`**: `default_controller.py` es el núcleo de la lógica del servidor, y `security_controller.py` gestiona la autenticación.
+    - **`models`**: Modelos como `usuario.py`, `perfil_usuario.py`, `metodo_pago.py`, y `Favoritos.py` mapean diferentes tablas en la base de datos.
+    - **Otros archivos**:
+      - CRUD específicos para `usuarios`, `perfiles`, `métodos de pago` y `favoritos`.
+      - Scripts de base de datos (`database.py`).
+
+### **Frontend:**
+- **Estructura:**
+  - `public`: Archivos estáticos como imágenes y manifest.json.
+  - `src`:
+    - **Componentes reutilizables**: Carpeta `components`.
+    - **Páginas**: Carpeta `pages`, con componentes como `HomePage`, `ContenidoPage`, y `PerfilesPage`.
+    - **Servicios**: Carpeta `services`, contiene archivos como `api.js`.
+
+---
+### **- Archivos Esenciales (.gitignore, README.md, etc.)**
+### **Directorios Principales:**
+Cada repositorio sigue un diseño claro y modular, basado en las mejores prácticas:
+- **`openapi_server`**: Contiene toda la lógica relacionada con el backend de cada servidor.
+- **`models`**: Define las entidades ORM y cómo estas se mapean a la base de datos PostgreSQL.
+- **`controllers`**: Implementa la lógica de negocio y los endpoints definidos en los archivos OpenAPI YAML.
+- **`test`**: Contiene pruebas para las funcionalidades de los servidores.
+- **Otros directorios**:
+  - `__pycache__`: Archivos temporales de Python.
+  - `frontend` (solo en el cliente): Incluye la interfaz gráfica para usuarios.
+
+### **Archivos Esenciales:**
+- **`.gitignore`**:
+  - Ignora archivos generados automáticamente:
+    - `*.pyc`, `__pycache__`
+    - Archivos de configuración locales como `.env`.
+- **`README.md`**:
+  - Proporciona una descripción del propósito y las instrucciones para usar cada servidor.
+  - Incluye:
+    - Pasos de instalación.
+    - Uso de la API.
+    - Dependencias clave.
+- **`requirements.txt`**:
+  - Lista dependencias como `Flask`, `SQLAlchemy`, `connexion`, asegurando la reproducibilidad.
+- **`Dockerfile`**:
+  - Configura el entorno para cada servidor usando contenedores Docker.
+  - Basado en imágenes `python:3.x`.
+- **CI/CD (`.travis.yml`)**:
+  - Define el pipeline de pruebas y despliegue automático.
+
+---
+### **Proposito de cada repositorio**
+### **Servidor `usuarios`:**
+Gestiona todo lo relacionado con los usuarios:
+- Registro y autenticación.
+- Perfiles (para multicuentas).
+- Métodos de pago.
+- Funcionalidad de favoritos.
+
+### **Servidor `contenidos`:**
+Maneja el catálogo de contenidos (películas, series, etc.):
+- CRUD de contenidos.
+- Recuperación de catálogos filtrados por género y orden.
+- Reproducción de contenidos.
+
+### **Servidor `calificaciones`:**
+Se encarga de las valoraciones de los contenidos:
+- CRUD de calificaciones.
+- Obtener las calificaciones de un contenido específico.
+- Manejo de comentarios y puntuaciones.
+
+### **Frontend:**
+La interfaz de usuario:
+- Permite a los usuarios interactuar con los servidores.
+- Implementado probablemente con React.
+- Se comunica con los servidores mediante los endpoints definidos en OpenAPI.
+
+---
+
 4. [Flujo de Trabajo en Git](#flujo-de-trabajo-en-git)
    - Estrategia de Branching
    - Modelo GitFlow
