@@ -591,6 +591,6 @@ Nuestro proyecto ha logrado integrar de manera exitosa herramientas y metodolog�
 
 ## 🌟 Reflexión Final
 
-Este proyecto no solo representa un producto técnico, sino también un ejemplo del poder de la **colaboración**, la **organización** y el uso estratégico de herramientas modernas. Estamos preparados para afrontar nuevos desafíos con una base sólida y un equipo comprometido. ¡El futuro es brillante! 🌈✨
+Este proyecto no solo representa un producto técnico, sino también un ejemplo del poder de la **colaboración**, la **organización** y el uso estratégico de herramientas modernas. Estamos preparados para afrontar nuevos desafíos con una base sólida y un equipo comprometido. ¡El futuro es brillante! ✨
 
 
