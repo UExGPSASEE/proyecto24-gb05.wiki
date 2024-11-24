@@ -50,8 +50,8 @@ Un commit es una captura de los cambios realizados en el proyecto. Es un punto d
 - Un mensaje descriptivo sobre qué se modificó y por qué.
 - Información del autor y la fecha.
 
-3. [Estructura del Repositorio](#estructura-del-repositorio)
-###**- Directorios Principales**
+## 3. Estructura del Repositorio
+### - Directorios Principales
 ### **Servidor `calificaciones`:**
 - **Raíz:**
   - `.dockerignore`, `.gitignore`, `.travis.yml`, `Dockerfile`: Configuración de Docker, git y CI/CD.
@@ -151,7 +151,7 @@ Se encarga de las valoraciones de los contenidos:
 ### **Frontend:**
 La interfaz de usuario:
 - Permite a los usuarios interactuar con los servidores.
-- Implementado probablemente con React.
+- Implementado con React.
 - Se comunica con los servidores mediante los endpoints definidos en OpenAPI.
 
 ---
