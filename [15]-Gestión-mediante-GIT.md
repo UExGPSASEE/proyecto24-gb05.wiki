@@ -382,22 +382,44 @@ graph TD;
     feature2 --> develop;
     develop --> main;
 
-**Aquí están los diagrama de flujo pertenecientes a los 4 repositorios después de hacer el ultimo merge no fast forward de develop a main**
 
-Estructura perteneciente a repositorio de calificaciones
-![estructura calificaciones](https://github.com/user-attachments/assets/75dcb741-102d-4130-b960-be2f208a1802)
+# Diagramas de Flujo: Repositorios Después del Último Merge
 
-Estructura perteneciente a repositorio de Contenidos
-![estructura contenido](https://github.com/user-attachments/assets/334ad8f9-df99-44f0-991e-82e27120dfd4)
+A continuación, se presentan los diagramas de flujo y las estructuras de las ramas correspondientes a cada uno de los cuatro repositorios del proyecto, después de realizar el último merge **no fast forward** de `develop` a `main`.
 
-Estructura perteneciente a repositorio de Usuarios
-![estructura usuarios](https://github.com/user-attachments/assets/dd31a81f-11b7-4c7d-9f76-0742b967dd79)
+## Estructuras de los Repositorios
 
-Estructura perteneciente a repositorio de Frontend (parte 1)
-![frontend 1](https://github.com/user-attachments/assets/41c0bb0b-148e-4da8-8dcc-ad16a4605c25)
+### 📂 Repositorio de Calificaciones
+![Estructura Calificaciones]![estructura calificaciones](https://github.com/user-attachments/assets/75dcb741-102d-4130-b960-be2f208a1802)
 
-Estructura perteneciente a repositorio de Frontend (parte 2)
-![frontend 2](https://github.com/user-attachments/assets/e2181357-969a-431e-8473-04188848bdcd)
+- Este repositorio maneja las calificaciones de los contenidos, incluyendo operaciones CRUD y gestión de base de datos.
+
+---
+
+### 📂 Repositorio de Contenidos
+![Estructura Contenidos]![estructura contenido](https://github.com/user-attachments/assets/334ad8f9-df99-44f0-991e-82e27120dfd4)
+
+- Responsable de manejar el catálogo de contenidos, incluyendo películas, series, y operaciones de filtrado o reproducción.
+
+---
+
+### 📂 Repositorio de Usuarios
+![Estructura Usuarios]![estructura usuarios](https://github.com/user-attachments/assets/dd31a81f-11b7-4c7d-9f76-0742b967dd79)
+
+- Este repositorio gestiona las operaciones relacionadas con los usuarios, como registro, perfiles, métodos de pago y favoritos.
+
+---
+
+## Frontend
+
+### 📂 Parte 1 del Repositorio de Frontend
+![Frontend Parte 1]![frontend 1](https://github.com/user-attachments/assets/41c0bb0b-148e-4da8-8dcc-ad16a4605c25)
+
+### 📂 Parte 2 del Repositorio de Frontend
+![Frontend Parte 2]![frontend 2](https://github.com/user-attachments/assets/e2181357-969a-431e-8473-04188848bdcd)
+
+- Estas imágenes muestran la estructura del frontend, que se comunica con los repositorios backend para ofrecer una interfaz gráfica para los usuarios.
+
 
 # 📘 Git y GitHub en el Proyecto
 
